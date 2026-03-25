@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>استطلاع رأي: مكتب استلام الطرود بأولاد سلام</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        p.description {
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        input[type="text"], select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-family: inherit;
+        }
+        textarea {
+            resize: vertical;
+        }
+        .radio-group {
+            margin-bottom: 10px;
+        }
+        input[type="radio"] {
+            margin-left: 10px;
+        }
+        button {
+            width: 100%;
+            background-color: #27ae60;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #2ecc71;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>استطلاع رأي: فتح مكتب استلام الطرود</h2>
+    <p class="description">نسعى لدراسة إمكانية فتح مكتب متخصص لاستلام بضائع التجارة الإلكترونية في بلدية أولاد سلام لتسهيل وتسريع عملية التوصيل. رأيك يهمنا!</p>
+
+    <form action="https://formspree.io/akrambvfvjf@GMAIL.COM" method="POST">
+        
+        <div class="form-group">
+            <label>1. هل تتسوق وتشتري المنتجات عبر الإنترنت؟</label>
+            <div class="radio-group"><input type="radio" name="التسوق_عبر_الانترنت" value="نعم، بانتظام" required> نعم، بانتظام</div>
+            <div class="radio-group"><input type="radio" name="التسوق_عبر_الانترنت" value="أحياناً"> أحياناً</div>
+            <div class="radio-group"><input type="radio" name="التسوق_عبر_الانترنت" value="لا أتسوق"> لا أتسوق أبداً</div>
+        </div>
+
+        <div class="form-group">
+            <label>2. ما هي أبرز المشاكل التي تواجهها مع شركات التوصيل الحالية؟</label>
+            <div class="radio-group"><input type="radio" name="مشاكل_التوصيل" value="تكلفة التوصيل مرتفعة"> تكلفة التوصيل مرتفعة جداً (التوصيل للمنزل)</div>
+            <div class="radio-group"><input type="radio" name="مشاكل_التوصيل" value="تأخر في التوصيل"> تأخر وصول الطلبيات</div>
+            <div class="radio-group"><input type="radio" name="مشاكل_التوصيل" value="صعوبة التنسيق مع عامل التوصيل"> صعوبة التنسيق مع عامل التوصيل (Livreur)</div>
+            <div class="radio-group"><input type="radio" name="مشاكل_التوصيل" value="لا توجد مشاكل"> لا توجد مشاكل</div>
+        </div>
+
+        <div class="form-group">
+            <label>3. هل تؤيد فكرة وجود "مكتب استلام" في وسط أولاد سلام لتستلم منه طرودك في الوقت الذي يناسبك؟</label>
+            <div class="radio-group"><input type="radio" name="دعم_الفكرة" value="نعم بشدة" required> نعم بشدة (فكرة ممتازة)</div>
+            <div class="radio-group"><input type="radio" name="دعم_الفكرة" value="لا يهم"> لا يهم / نفس الشيء بالنسبة لي</div>
+            <div class="radio-group"><input type="radio" name="دعم_الفكرة" value="لا أؤيد"> لا أؤيد الفكرة</div>
+        </div>
+
+        <div class="form-group">
+            <label>4. ما هو سعر التوصيل (Stop Desk) الذي تراه مناسباً وعادلاً للاستلام من المكتب؟</label>
+            <select name="السعر_المقترح" required>
+                <option value="">اختر السعر المناسب...</option>
+                <option value="300 دج إلى 400 دج">300 دج - 400 دج</option>
+                <option value="400 دج إلى 500 دج">400 دج - 500 دج</option>
+                <option value="أكثر من 500 دج">أكثر من 500 دج</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>5. هل لديك أي اقتراحات إضافية لنجاح هذا المشروع في أولاد سلام؟</label>
+            <textarea name="اقتراحات" rows="4" placeholder="اكتب اقتراحاتك هنا..."></textarea>
+        </div>
+
+        <input type="hidden" name="_next" value="https://google.com">
+        <input type="hidden" name="_subject" value="إجابة جديدة: استطلاع رأي مكتب أولاد سلام">
+
+        <button type="submit">إرسال الإجابات</button>
+    </form>
+</div>
+
+</body>
+</html>
